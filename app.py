@@ -5,8 +5,11 @@ from tensorflow.keras.models import load_model
 from tensorflow.keras.preprocessing.sequence import pad_sequences
 
 ## Load the LSTM model
-lstm_model = load_model('./models/next_word_lstm.keras')
-gru_model = load_model('./models/next_word_gru.keras')
+# lstm_model = load_model('./models/next_word_lstm.keras')
+# gru_model = load_model('./models/next_word_gru.keras')
+lstm_model = load_model('./models/next_word_lstm.h5')
+gru_model = load_model('./models/next_word_gru.h5')
+
 ## load tokenizer
 with open('./models/tokenizer.pickle', 'rb') as file:
     tokenizer = pickle.load(file)
